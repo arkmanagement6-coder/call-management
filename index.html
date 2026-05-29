@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CallFlow CRM - Advanced Call Management & Telecalling CRM</title>
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              200: '#bfdbfe',
+              300: '#93c5fd',
+              400: '#60a5fa',
+              500: '#2563eb', /* Deep Blue */
+              600: '#1d4ed8',
+              700: '#1e40af',
+              800: '#1e3a8a',
+              900: '#1e3a8a',
+            },
+            accent: '#06b6d4', /* Cyan */
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Outfit', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- React & ReactDOM CDNs -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+  <!-- Babel Standalone to compile JSX in browser -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- SVG / Simple Chart support using Tailwind SVG - Recharts UMD can be buggy, so custom high-fidelity SVG/HTML components for charts are extremely robust and visually stunning! -->
+</head>
+<body class="bg-[#f8fafc] min-h-screen text-[#0f172a] antialiased">
+  <div id="root">
+    <!-- Loader before React mounts -->
+    <div class="flex flex-col items-center justify-center min-h-screen bg-slate-50">
+      <div class="relative w-16 h-16">
+        <div class="absolute inset-0 rounded-full border-4 border-primary-200 animate-pulse"></div>
+        <div class="absolute inset-0 rounded-full border-4 border-t-primary-500 border-r-transparent border-b-transparent border-l-transparent animate-spin"></div>
+      </div>
+      <h2 class="mt-6 text-xl font-semibold text-slate-700 font-display animate-pulse">Loading CallFlow CRM...</h2>
+      <p class="mt-2 text-sm text-slate-400">Initializing database modules & telephony engine</p>
+    </div>
+  </div>
+
+  <!-- Main React Application -->
+  <script type="text/babel" src="app.js"></script>
+</body>
+</html>
